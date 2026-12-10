@@ -1,5 +1,3 @@
-#dev/creator-tubakhxn
-
 # Gesture Robot Arm - Auto Pick and Place
 
 Control a simulated 3R robot arm with your webcam and hand gestures. Make a fist and the arm picks up the red cube and carries it to the blue bin by itself. Show an open palm and it drops the cube in.
