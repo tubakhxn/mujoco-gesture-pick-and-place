@@ -1,0 +1,33 @@
+{
+  "camera_index": 0,
+  "sensitivity": 1.0,
+  "gain_xy": 0.55,
+  "gain_z": 0.45,
+  "deadzone_xy": 0.012,
+  "deadzone_z": 0.012,
+  "hand_smoothing": 0.45,
+  "target_smoothing": 0.25,
+  "max_speed_xy": 0.3,
+  "max_speed_z": 0.2,
+  "pinch_close": 0.32,
+  "pinch_open": 0.5,
+  "workspace": {
+    "x": [
+      0.1,
+      0.28
+    ],
+    "y": [
+      -0.22,
+      0.22
+    ],
+    "z_above_table": [
+      0.014,
+      0.2
+    ]
+  },
+  "gesture_hold": 0.35,
+  "auto_hover": 0.1,
+  "auto_grab_time": 0.9,
+  "auto_drop_time": 0.9,
+  "auto_timeout": 8.0
+}
